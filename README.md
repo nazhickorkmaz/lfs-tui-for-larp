@@ -17,7 +17,7 @@ Building LFS is hard. One missed export or a compilation error can ruin hours of
  Quick Start
 
 # Clone the repository
-git clone https://github.com/nazhickorkmaz/lfs-commander.git
+git clone https://github.com/nazhickorkmaz/lfs-tui-for-larp
 
 # Navigate to the project directory
 cd lfs-commander
